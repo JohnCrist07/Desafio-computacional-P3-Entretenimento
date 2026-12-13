@@ -54,5 +54,9 @@ Espaço destinado ao relato individual de cada integrante sobre o aprendizado na
 - **[John Crist de Carvalho Silva]:** Passar por essa disciplina mudou bastante o jeito como eu olho para a computação no dia a dia. Antes de sair escrevendo código, fez muito sentido entender a base de tudo, desde a diferença entre os tipos de software e hardware até os cinco pilares da programação, que me deram o norte para começar no Python com variáveis, condicionais e laços de repetição. Mas foi quando entramos em listas que a matéria para mim ficou boa, antes eu vivia criando muitas variáveis, e parar de criar uma variável para cada coisa, montar coleções, quebrar a cabeça com erros chatos, testar o que podia dar errado e ver um catálogo de CRUD ganhando forma deu outra cara para o aprendizado.
 - **[Luís Filipe Rodrigues pessoa Medeiros]:** [Testemunho individual]
 - **[Mikael Henzo Figueiredo Souza de Oliveira]:** [Testemunho individual]
-- **[Eduardo Vitorio Santos Frazão Santana]:** [Testemunho individual]
+- **[Eduardo Vitorio Santos Frazão Santana]:** [Durante as aulas de Fundamentos de Computação, aprendi sobre lógica de programação, pensamento computacional e como criar algoritmos. Também tive contato com Python, aprendendo a usar variáveis, condicionais, listas e operações.
+
+Além disso, estudei sobre o funcionamento dos computadores, como hardware, software, memória e processador. Também aprendi sobre conversão de bases numéricas e estruturas de dados.
+
+Essas aulas foram importantes para aumentar meus conhecimentos sobre computação e entender melhor como a programação funciona na prática.]
 - **[Joadson Rodrigues de Souza]:** [Testemunho individual]
