@@ -1,0 +1,38 @@
+[
+  {
+    "nome": "Netflix",
+    "categoria": "Streaming de Vídeo",
+    "valor_mensal": 44.9,
+    "horas_uso_mes": 25.0
+  },
+  {
+    "nome": "Spotify",
+    "categoria": "Música",
+    "valor_mensal": 21.9,
+    "horas_uso_mes": 40.0
+  },
+  {
+    "nome": "Prime Video",
+    "categoria": "Streaming de Vídeo",
+    "valor_mensal": 19.9,
+    "horas_uso_mes": 3.0
+  },
+  {
+    "nome": "Disney+",
+    "categoria": "Streaming de Vídeo",
+    "valor_mensal": 43.9,
+    "horas_uso_mes": 0.0
+  },
+  {
+    "nome": "Xbox Game Pass",
+    "categoria": "Jogos",
+    "valor_mensal": 35.99,
+    "horas_uso_mes": 18.0
+  },
+  {
+    "nome": "Max",
+    "categoria": "Streaming de Vídeo",
+    "valor_mensal": 39.9,
+    "horas_uso_mes": 4.0
+  }
+]
