@@ -59,4 +59,5 @@ Espaço destinado ao relato individual de cada integrante sobre o aprendizado na
 Além disso, estudei sobre o funcionamento dos computadores, como hardware, software, memória e processador. Também aprendi sobre conversão de bases numéricas e estruturas de dados.
 
 Essas aulas foram importantes para aumentar meus conhecimentos sobre computação e entender melhor como a programação funciona na prática.]
-- **[Joadson Rodrigues de Souza]:** [Testemunho individual]
+- **[Joadson Rodrigues de Souza]:**
+Essa disciplina foi o meu primeiro contato com a programação, e gostei bastante da experiência. Começamos pelo pensamento computacional e pela lógica de programação, o que me ajudou a entender como dividir um problema em partes e organizar a solução em pseudocódigo e fluxograma antes de escrever o código. Também conheci a base da computação, como hardware, software, arquitetura de computadores e conversão de bases. O que mais gostei foi aprender a programar em Python: trabalhar com variáveis, condicionais, listas e dicionários e ver um CRUD funcionando nos laboratórios. Hoje vejo a programação como uma ferramenta para resolver problemas do dia a dia e quero continuar aprendendo.
